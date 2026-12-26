@@ -1,0 +1,17 @@
+name: Feature request / Предложение
+description: Describe a workflow that could be improved.
+title: "[Idea] "
+body:
+  - type: textarea
+    id: workflow
+    attributes:
+      label: Current task / Что хочется сделать
+      description: Describe the task without private data or credentials.
+    validations:
+      required: true
+  - type: textarea
+    id: result
+    attributes:
+      label: Proposed change / Какое изменение поможет
+    validations:
+      required: true

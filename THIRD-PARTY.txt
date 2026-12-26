@@ -1,0 +1,25 @@
+ArgonTrace Community 0.4.1
+Third-party components retain their own license terms.
+
+The portable build includes the CPython 3.14.11 Windows x64 embeddable distribution.
+See runtime/LICENSE.txt for the PSF license and notices concerning the libraries
+shipped with this distribution, including OpenSSL, SQLite and the Windows runtime.
+Official source: https://www.python.org/ftp/python/3.14.11/
+The Python search path configuration is customized for this application.
+IANA zone data is packaged from the tzdata 2026.6 wheel with its license files
+in runtime/tzdata-LICENSE.txt and runtime/tzdata-LICENSE_APACHE.txt.
+Source: https://pypi.org/project/tzdata/2026.6/
+The console host is built with Zig 0.14.1 targeting Windows GNU.
+See runtime/zig-license.txt. Build tools are not required to run this package.
+API providers, labels, assets and explorers belong to their respective operators.
+Listing them does not imply affiliation, endorsement or a right to resell data.
+
+Terminal dependencies from PyPI, compiled as bytecode.
+See runtime/notices for the supplied licenses.
+markdown_it_py==4.4.0
+mdurl==0.1.2
+prompt_toolkit==3.0.53
+pygments==2.21.1
+pyperclip==1.11.0
+rich==15.0.0
+wcwidth==0.9.6

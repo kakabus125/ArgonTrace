@@ -1,0 +1,34 @@
+name: Bug report / Ошибка
+description: Reproduce a problem without sharing private data.
+title: "[Bug] "
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Do not include API keys, profiles, order IDs, private addresses or raw reports.
+        Удали ключи, данные клиентов, идентификаторы заказов и приватные метки.
+  - type: input
+    id: version
+    attributes:
+      label: Version and OS / Версия и ОС
+      placeholder: "0.4.1, Windows 11 x64"
+    validations:
+      required: true
+  - type: input
+    id: network
+    attributes:
+      label: Network and tool / Сеть и инструмент
+      placeholder: "BTC, Trace Funds"
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce / Шаги для повторения
+      description: Prefer a public example from START-RU.md.
+    validations:
+      required: true
+  - type: textarea
+    id: result
+    attributes:
+      label: Expected and actual result / Ожидаемый и фактический результат
+    validations:
+      required: true

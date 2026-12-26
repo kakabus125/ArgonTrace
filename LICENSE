@@ -1,0 +1,54 @@
+ArgonTrace Community Edition
+Personal Use License
+
+Copyright (c) 2026 kakabus125. All rights reserved.
+
+1. Scope
+
+This license covers the original ArgonTrace Community source code, compiled
+application, documentation and artwork supplied with this distribution.
+The copyright holder retains all rights except those expressly granted here.
+
+2. Permitted personal use
+
+An individual may download, inspect, build from the unmodified source,
+install and run the unmodified application on their own devices for their
+own personal, non-commercial use, free of charge. This permission is
+non-exclusive and non-transferable. It includes copies reasonably needed
+for installation and personal backup. Keep all notices intact.
+
+You may adjust settings through the supplied configuration options, use
+your own data and create reports for personal use. You may share a link to
+the official repository or release page.
+
+3. Restrictions
+
+Without separate written permission from the copyright holder you may not
+
+- modify, adapt, translate or create derivative versions of the software,
+  including for private use
+- redistribute, publish, mirror, repackage, bundle, sell, rent, sublicense
+  or otherwise provide copies of the source or binaries to others, whether
+  unchanged or modified, for free or for payment
+- remove or alter attribution, present the program as your own work,
+  change its name or branding, or distribute it under the appearance of
+  a different application
+- use the software on behalf of an organization, as a hosted service,
+  for client work or for any other professional or commercial purpose.
+
+4. Separate rights
+
+These terms do not limit rights that cannot be restricted under applicable
+law or permissions granted independently under the applicable terms of
+the hosting platform, including GitHub's in-service viewing and forking
+rights for public repositories. Third-party components remain governed
+by their respective licenses. See THIRD-PARTY.txt and bundled notices.
+
+5. Warranty
+
+To the extent permitted by applicable law, the software is supplied as is,
+without warranties. Results may be incomplete or incorrect. Check material
+findings against independent sources.
+
+Official repository
+https://github.com/kakabus125/ArgonTrace

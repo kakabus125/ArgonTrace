@@ -1,0 +1,19 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+license = {file = "LICENSE"}
+readme = "README.md"
+name = "argontrace"
+version = "0.4.1"
+description = "Read-only multi-chain transfer search and tracing"
+requires-python = ">=3.11"
+dependencies = ["markdown_it_py==4.4.0", "mdurl==0.1.2", "prompt_toolkit==3.0.53", "pygments==2.21.1", "pyperclip==1.11.0", "rich==15.0.0", "wcwidth==0.9.6", "tzdata>=2025.1; platform_system=='Windows'"]
+
+[project.scripts]
+argontrace = "scope.entry:main"
+ledgerscope = "scope.entry:main"
+
+[tool.setuptools]
+packages = ["scope", "argontrace", "ledgerscope"]
