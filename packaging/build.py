@@ -1,3 +1,7 @@
+# SPDX-FileCopyrightText: 2026 kakabus125
+# SPDX-License-Identifier: AGPL-3.0-only
+# See NOTICE in the project root for additional terms under AGPLv3 section 7.
+
 """Build the portable Windows package with CPython 3.14 on Linux or Windows."""
 
 import argparse
@@ -19,7 +23,7 @@ from tempfile import TemporaryDirectory
 ROOT = Path(__file__).resolve().parents[1]
 DIST = ROOT / "dist"
 EDITION = "Community"
-VERSION = "0.4.1"
+VERSION = "0.4.2"
 RELEASE = f"ArgonTrace-{VERSION}-{EDITION}-Windows-x64"
 PYTHON_URL = "https://www.python.org/ftp/python/3.14.11/python-3.14.11-embed-amd64.zip"
 PYTHON_SHA = "52b9775fe08eb7344068fb2ea161482cd78fdccbbe921603271cd60aaaec5964"
@@ -180,6 +184,8 @@ def build():
             "START-RU.md",
             "THIRD-PARTY.txt",
             "LICENSE",
+            "NOTICE",
+            "SECURITY.md",
             ".env.example",
             "CHANGELOG.md",
         ]:
@@ -192,9 +198,6 @@ def build():
         ):
             (base / path).parent.mkdir(parents=True, exist_ok=True)
             copyfile(ROOT / path, base / path)
-        for extra in ("NOTICE", "SECURITY.md"):
-            if (ROOT / extra).is_file():
-                copyfile(ROOT / extra, base / extra)
         for file, args in [
             ("START.cmd", "%*"),
             ("run.cmd", "%*"),
@@ -202,6 +205,9 @@ def build():
         ]:
             cmd = [
                 "@echo off",
+                "rem SPDX-FileCopyrightText: 2026 kakabus125",
+                "rem SPDX-License-Identifier: AGPL-3.0-only",
+                "rem See NOTICE for additional terms under AGPLv3 section 7.",
                 "setlocal",
                 'cd /d "%~dp0"',
                 'set "ARGONTRACE_BIN_DIR=%CD%"',

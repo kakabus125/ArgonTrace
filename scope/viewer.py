@@ -1,3 +1,7 @@
+# SPDX-FileCopyrightText: 2026 kakabus125
+# SPDX-License-Identifier: AGPL-3.0-only
+# See NOTICE in the project root for additional terms under AGPLv3 section 7.
+
 """A standalone report renderer. No remote scripts or tracking."""
 
 import json
@@ -16,7 +20,7 @@ def report_page(report, lang):
 PAGE = r"""<!doctype html>
 <html lang="@LANG@"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'; base-uri 'none'">
-<title>ArgonTrace Community · 0.4.1</title>
+<title>ArgonTrace Community · 0.4.2</title>
 <style>
 *{box-sizing:border-box}body{margin:0 auto;padding:24px clamp(14px,4vw,70px);max-width:1800px;background:#0d141e;color:#e3edf6;font:14px/1.5 system-ui,sans-serif}
 header,nav,footer{display:flex;align-items:center;gap:12px;flex-wrap:wrap}
@@ -33,7 +37,7 @@ table{width:100%;border-collapse:collapse;text-align:left;font:13px/1.6 ui-monos
 #q{width:min(380px,100%);margin:14px 0}#note{color:#f5bf7c}footer{margin-top:14px}.sel{background:#234737}
 @media(max-width:750px){#main{grid-template-columns:1fr}aside{max-height:230px;border:0;border-top:1px solid #304155}canvas{height:340px}}
 </style>
-<header><h1><b>ArgonTrace</b> <span id="title"></span></h1><small>Community · 0.4.1</small><button id="save">↓ JSON</button></header>
+<header><h1><b>ArgonTrace</b> <span id="title"></span></h1><small>Community · 0.4.2</small><button id="save">↓ JSON</button></header>
 <p id="scope"></p><div id="note"></div>
 <div id="main"><div id="stage"><canvas id="map"></canvas><nav><button id="minus">−</button><button id="plus">+</button><button id="fit"></button></nav></div><aside id="info"></aside></div>
 <input id="q" type="search"><span id="total"></span>

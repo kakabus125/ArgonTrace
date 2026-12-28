@@ -1,3 +1,7 @@
+# SPDX-FileCopyrightText: 2026 kakabus125
+# SPDX-License-Identifier: AGPL-3.0-only
+# See NOTICE in the project root for additional terms under AGPLv3 section 7.
+
 """Distribution checks that also run against the portable application zip."""
 
 from contextlib import redirect_stdout
@@ -31,11 +35,11 @@ class Release(unittest.TestCase):
 
     def test_build_identity(self):
         info = self.call("--check")
-        self.assertEqual((info["edition"], info["version"]), ("Community", "0.4.1"))
+        self.assertEqual((info["edition"], info["version"]), ("Community", "0.4.2"))
         out = io.StringIO()
         with self.assertRaises(SystemExit), redirect_stdout(out):
             parser().parse_args(["--version"])
-        self.assertEqual(out.getvalue().strip(), "ArgonTrace Community 0.4.1")
+        self.assertEqual(out.getvalue().strip(), "ArgonTrace Community 0.4.2")
 
     def test_action_inventory(self):
         groups = parser()._mutually_exclusive_groups

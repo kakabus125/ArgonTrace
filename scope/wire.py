@@ -1,3 +1,7 @@
+# SPDX-FileCopyrightText: 2026 kakabus125
+# SPDX-License-Identifier: AGPL-3.0-only
+# See NOTICE in the project root for additional terms under AGPLv3 section 7.
+
 """Bounded read-only HTTP transport with per-network observations."""
 
 import gzip
@@ -133,7 +137,7 @@ class Wire:
         h = {
             "Accept": "application/json, text/plain",
             "Accept-Encoding": "gzip",
-            "User-Agent": "ArgonTrace/0.4.1",
+            "User-Agent": "ArgonTrace/0.4.2",
             **(headers or {}),
         }
         if payload is not None:

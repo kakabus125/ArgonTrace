@@ -1,19 +1,19 @@
 ![ArgonTrace Community · a Bitcoin output splits into 10 and 30 BTC](docs/assets/banner.png)
 
-# ArgonTrace Community 0.4.1
+# ArgonTrace Community 0.4.2
 
-[**Download for Windows x64 (.zip)**](https://github.com/kakabus125/ArgonTrace/releases/download/v0.4.1/ArgonTrace-0.4.1-Community-Windows-x64.zip) · [Руководство на русском](START-RU.md) · [Run from source](#run-from-source) · [Report a bug](https://github.com/kakabus125/ArgonTrace/issues/new/choose)
+[**Download for Windows x64 (.zip)**](https://github.com/kakabus125/ArgonTrace/releases/download/v0.4.2/ArgonTrace-0.4.2-Community-Windows-x64.zip) · [Руководство на русском](START-RU.md) · [Run from source](#run-from-source) · [Report a bug](https://github.com/kakabus125/ArgonTrace/issues/new/choose)
 
 ArgonTrace is a terminal tool for looking up public blockchain transfers. If you only know the amount and approximate time, search across **16 networks**. If you have an address or transaction ID, you can trace the next transfers on **11 networks**, including Bitcoin, TON and Solana.
 
-Community is free for [personal, non-commercial use](LICENSE). It runs in English and Russian. You never need to connect a wallet or enter a private key or seed phrase.
+Community is open source under [AGPLv3](LICENSE) with [additional terms on attribution and branding](NOTICE). It runs in English and Russian. You never need to connect a wallet or enter a private key or seed phrase.
 
 [CLI reference](docs/QUICKSTART.md) · [Release notes](docs/RELEASE.md) · [All releases](https://github.com/kakabus125/ArgonTrace/releases)
 
 ## First run
 
-1. Extract **ArgonTrace-0.4.1-Community-Windows-x64.zip** in full. Keep `runtime` next to `ArgonTrace.exe`. Python is included.
-2. Run `CHECK.cmd` to verify the local installation. Expect **Community**, **0.4.1**, **16** search networks and **11** tracing networks.
+1. Extract **ArgonTrace-0.4.2-Community-Windows-x64.zip** in full. Keep `runtime` next to `ArgonTrace.exe`. Python is included.
+2. Run `CHECK.cmd` to verify the local installation. Expect **Community**, **0.4.2**, **16** search networks and **11** tracing networks.
 3. Start `ArgonTrace.exe`. Use ↑ and ↓ to choose, Enter to confirm and Esc to return. Switch language in **Настройки / Language** or launch with `--lang en`.
 4. Press **P** and paste a public address, transaction ID or explorer link. If several networks match, select one. You can also start with **Live search** and choose a time window and amount.
 
@@ -75,6 +75,10 @@ From an environment with the dependencies installed, run `python -m unittest dis
 
 The parser handles pasted text locally. Live queries go to external providers. Supply read-only API keys only if needed. Keep `.env`, reports and the database outside Git. See the [security guidance](SECURITY.md).
 
-Free for individual, non-commercial use under the [personal use license](LICENSE). You can inspect the code, build an unchanged copy and configure the app. Modifying, repackaging, rebranding and redistributing ArgonTrace require separate permission. GitHub platform rights and third-party licenses remain in effect. Share the [official release link](https://github.com/kakabus125/ArgonTrace/releases/latest).
+ArgonTrace Community is licensed under the [GNU Affero General Public License, version 3 only](LICENSE). You can use it commercially, modify it, sell copies and distribute forks under the license. If you distribute a covered binary, make the corresponding source available as required by section 6. If you modify the program and your version supports remote interaction over a network, prominently offer those users free access to its corresponding source as required by section 13.
 
-© 2026 kakabus125. All rights reserved. [License](LICENSE) · [Third-party notices](THIRD-PARTY.txt)
+Keep the credit to **kakabus125** as the original author. Clearly identify modified versions and date your changes. You can give your fork its own name. Do not claim authorship of the original code or present a fork as an official release. The license grants no trademark rights to the ArgonTrace name or logo. See [NOTICE](NOTICE) for the section 7 terms.
+
+[Source for the 0.4.2 Windows build](https://github.com/kakabus125/ArgonTrace/archive/refs/tags/v0.4.2.zip) · [Third-party notices](THIRD-PARTY.txt)
+
+© 2026 kakabus125

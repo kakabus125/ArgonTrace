@@ -1,4 +1,4 @@
-# ArgonTrace Community 0.4.1 · Command reference
+# ArgonTrace Community 0.4.2 · Command reference
 
 [Overview](../README.md) · [Русский](../START-RU.md)
 
@@ -98,7 +98,7 @@ From a clean source directory with CPython 3.14 installed, use a fresh environme
 py -3.14 -m venv .venv-build
 .\.venv-build\Scripts\python.exe -m pip install ziglang==0.14.1
 .\.venv-build\Scripts\python.exe packaging/build.py
-.\.venv-build\Scripts\python.exe packaging/verify.py dist/ArgonTrace-0.4.1-Community-Windows-x64.zip
+.\.venv-build\Scripts\python.exe packaging/verify.py dist/ArgonTrace-0.4.2-Community-Windows-x64.zip
 ```
 
-The Windows build runs both launchers with `--check --json`. A cross-build can validate file contents and identity but still needs a Windows launch test. The archive contains an internal `SHA256SUMS.txt` file. Whole-file hashes can change across rebuilds. Keep both the executable and its runtime folder. See the [license](../LICENSE) before using a build.
+The Windows build runs both launchers with `--check --json`. A cross-build can validate file contents and identity but still needs a Windows launch test. The archive contains an internal `SHA256SUMS.txt` file. Whole-file hashes can change across rebuilds. Keep both the executable and its runtime folder. The archive includes [AGPLv3](../LICENSE), the [section 7 terms](../NOTICE) and [third-party notices](../THIRD-PARTY.txt).

@@ -1,3 +1,7 @@
+# SPDX-FileCopyrightText: 2026 kakabus125
+# SPDX-License-Identifier: AGPL-3.0-only
+# See NOTICE in the project root for additional terms under AGPLv3 section 7.
+
 """Offline acceptance checks for local detection, profiles and API failover."""
 
 import os
@@ -264,4 +268,4 @@ class LocalAndRoutes(TestCase):
             self.assertTrue(all(len(item) == 1 for item in results))
 
     def test_version(self):
-        self.assertEqual(VERSION, "0.4.1")
+        self.assertEqual(VERSION, "0.4.2")

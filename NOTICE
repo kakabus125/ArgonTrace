@@ -1,0 +1,58 @@
+ArgonTrace Community
+Copyright (c) 2026 kakabus125
+Original author of ArgonTrace Community: kakabus125
+
+License
+-------
+
+You may use, modify and redistribute this edition under the GNU Affero
+General Public License, version 3 only (AGPL-3.0-only). The complete
+license is in LICENSE. The program comes without any warranty, to the
+extent permitted by law. See sections 15 and 16 of LICENSE.
+
+The following terms apply to the original ArgonTrace Community material
+provided by kakabus125, including the code, documentation and artwork.
+Third-party material remains subject to its own terms. See THIRD-PARTY.txt.
+
+Additional terms under section 7 of the GNU AGPLv3
+---------------------------------------------------
+
+1. Attribution (section 7(b))
+
+   Preserve the following attribution in the material or in the
+   Appropriate Legal Notices displayed by a work containing it:
+
+   Original author of ArgonTrace Community: kakabus125
+
+   You may retain this file with the material to satisfy this requirement.
+   No splash screen or advertising credit is required.
+
+2. Origin (section 7(c))
+
+   Do not misrepresent the origin of the material. In particular, do not
+   claim that you wrote the original code. You may identify yourself as
+   the author of your own contributions.
+
+3. Modified versions (section 7(c))
+
+   Clearly mark modified versions as different from the original in a
+   reasonable way, for example in a version notice or accompanying README.
+   Do not present a modified version as an official ArgonTrace release.
+   When conveying a modified work, include the prominent modification
+   notice and relevant date required by section 5(a).
+
+4. Publicity and marks (sections 7(d) and 7(e))
+
+   Do not use the original author's name to promote a modified version
+   or imply the author's endorsement without permission. This license
+   grants no rights under trademark law to use the ArgonTrace name,
+   logo, trade names, trademarks or service marks. This does not limit
+   truthful attribution, identification of the original project or any
+   use permitted by applicable law.
+
+These terms do not prohibit commercial use, sale of copies, distribution
+of forks under other names or modification under the GNU AGPLv3.
+
+Source for the official Community 0.4.2 build, including build scripts:
+https://github.com/kakabus125/ArgonTrace/archive/refs/tags/v0.4.2.zip
+Build instructions: docs/QUICKSTART.md

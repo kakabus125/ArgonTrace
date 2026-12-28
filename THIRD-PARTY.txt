@@ -1,4 +1,4 @@
-ArgonTrace Community 0.4.1
+ArgonTrace Community 0.4.2
 Third-party components retain their own license terms.
 
 The portable build includes the CPython 3.14.11 Windows x64 embeddable distribution.

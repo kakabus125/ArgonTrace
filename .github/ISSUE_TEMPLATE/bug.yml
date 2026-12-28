@@ -1,3 +1,7 @@
+# SPDX-FileCopyrightText: 2026 kakabus125
+# SPDX-License-Identifier: AGPL-3.0-only
+# See NOTICE in the project root for additional terms under AGPLv3 section 7.
+
 name: Bug report / Ошибка
 description: Reproduce a problem without sharing private data.
 title: "[Bug] "
@@ -11,7 +15,7 @@ body:
     id: version
     attributes:
       label: Version and OS / Версия и ОС
-      placeholder: "0.4.1, Windows 11 x64"
+      placeholder: "0.4.2, Windows 11 x64"
     validations:
       required: true
   - type: input
